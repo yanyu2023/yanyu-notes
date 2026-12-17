@@ -12,9 +12,12 @@
 
 ## 下载
 
-到 [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes-v1.0.0.zip`，解压到任意文件夹，双击里面的 `StickyNote.exe` 即可。
+到 [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes.zip`，解压到任意文件夹，双击里面的 `烟雨便签.exe` 即可。
+
+直链（每次发新版都指向最新）：`https://github.com/yanyu2023/yanyu-notes/releases/latest/download/yanyu-notes.zip`
 
 - 免安装：单个 exe，约 110 KB
+- 程序名 / 窗口标题：烟雨便签
 - 支持 Windows 10 / 11（系统自带的 .NET Framework 4.x，不用另外装运行库）
 - 第一次运行可能弹出「Windows 已保护你的电脑」（程序没有数字签名证书）：点「更多信息」→「仍要运行」
 
@@ -43,6 +46,7 @@
 ## 说明
 
 - 程序不联网，平时便签留在桌面、程序在托盘，点「退出便签」才完全结束
+- 老的 `StickyNote.exe` 与新版 `烟雨便签.exe` 共用同一个数据目录，换新版后原来的便签都还在
 - 支持多张便签，每张独立保存，所有窗口共用一个托盘图标
 - 高 DPI 下按系统 DPI 缩放，文字清晰
 - 本仓库只提供可直接运行的下载包，暂不包含源代码
