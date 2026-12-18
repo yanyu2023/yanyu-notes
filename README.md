@@ -16,7 +16,7 @@
 |---|---|---|
 | 版本 | 1.0.1 | 1.0.4 |
 | 技术栈 | C# + WinForms（.NET Framework 4.x，系统自带） | C# + Avalonia 11（.NET 8，deb 自包含） |
-| 怎么拿到 | [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes.zip`，解压双击 `烟雨便签.exe` | 见 [linux/README.md](linux/README.md)，`bash scripts/build-deb.sh` 自行打包 |
+| 怎么拿到 | [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes.zip`，解压双击 `烟雨便签.exe` | [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes-linux-amd64.deb`，用 `linux/scripts/install.sh` 或 `sudo dpkg-deb -x` 安装 |
 | 源码 | [windows/](windows/) | [linux/](linux/) |
 | 数据目录 | `%APPDATA%\SimpleStickyNote\notes\` | `~/.config/SimpleStickyNote/notes/` |
 | 开机自启 | 注册表 Run 项 | `~/.config/autostart/yanyu-notes.desktop` |
@@ -24,6 +24,8 @@
 Windows 版免安装、不联网、单个 exe 约 110 KB；第一次运行如果弹「Windows 已保护你的电脑」（程序没有数字签名证书），点「更多信息」→「仍要运行」。
 
 Windows 安装包直链（每次发新版都指向最新）：`https://github.com/yanyu2023/yanyu-notes/releases/latest/download/yanyu-notes.zip`
+
+Linux 安装包直链：`https://github.com/yanyu2023/yanyu-notes/releases/latest/download/yanyu-notes-linux-amd64.deb`
 
 ## 功能
 

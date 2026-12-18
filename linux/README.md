@@ -46,21 +46,26 @@ bash scripts/build-deb.sh
 
 ## 安装
 
-**方式一：用 deb 包（推荐）**
+**方式零：用已打包好的 deb（最省事）**
 
-把 deb 和 `scripts/install.sh` 放到同一目录，然后：
+从 [Releases](https://github.com/yanyu2023/yanyu-notes/releases/latest) 下载 `yanyu-notes-linux-amd64.deb`，然后：
+
+```bash
+# 解包安装（不需要 dpkg 安装器，也就绕开了未签名包的校验）
+sudo dpkg-deb -x yanyu-notes-linux-amd64.deb /
+```
+
+或者把 deb 和 `scripts/install.sh` 放到同一目录，运行它（会顺带建好桌面快捷方式）：
 
 ```bash
 bash install.sh
 ```
 
-或手动解包（不需要 dpkg 安装器，也就绕开了未签名包的校验）：
-
-```bash
-sudo dpkg-deb -x yanyu-notes_<版本号>_amd64.deb /
-```
-
 装完双击桌面图标，或终端执行 `yanyu-notes`。
+
+**方式一：自己构建 deb**
+
+见上面「构建」一节：`bash scripts/build-deb.sh`，产物在 `dist/`，再用 `install.sh` 或 `dpkg-deb -x` 装上。
 
 **方式二：不用 deb，直接跑自包含目录（绿色版）**
 
