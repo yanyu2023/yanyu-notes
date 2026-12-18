@@ -1,0 +1,15 @@
+# 构建产物
+windows/bin/
+windows/obj/
+linux/bin/
+linux/obj/
+linux/build/
+linux/dist/
+linux/publish/
+*.user
+.vs/
+.vscode/
+.idea/
+*.deb
+Thumbs.db
+desktop.ini
